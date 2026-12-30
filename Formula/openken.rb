@@ -5,23 +5,23 @@ class Openken < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/variadic-sh/openken/releases/download/v0.1.0/openken-darwin-arm64.tar.gz"
-      sha256 "f0393aa696bc70235646230741364006d0e0c17aa295b36582bf3b75523afdc9"
+      url "https://github.com/variadic-sh/openken/releases/download/v0.2.0/openken-darwin-arm64.tar.gz"
+      sha256 "a03fb3c3808fda47c7cc76e6ae23a154a8c262b37097d8d75fc1e277b599d463"
     end
     on_intel do
-      url "https://github.com/variadic-sh/openken/releases/download/v0.1.0/openken-darwin-x64.tar.gz"
-      sha256 "163d051b5b458ffabec1bed6438596e4aa66e52f326e5d8b38497cc43ec2f1c2"
+      url "https://github.com/variadic-sh/openken/releases/download/v0.2.0/openken-darwin-x64.tar.gz"
+      sha256 "a16e2630e568cbebabca71e4673afec14a6f85ee3319ef4ca26fc1870f61a976"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/variadic-sh/openken/releases/download/v0.1.0/openken-linux-arm64.tar.gz"
-      sha256 "d34ce9dbb509c61978fbe950d84031ba967764b331c2d0ec9e5a0dfcdbc0a48f"
+      url "https://github.com/variadic-sh/openken/releases/download/v0.2.0/openken-linux-arm64.tar.gz"
+      sha256 "5ce68297852195190e6826fff9043016e88ca15642b647228ec96e19aae91c43"
     end
     on_intel do
-      url "https://github.com/variadic-sh/openken/releases/download/v0.1.0/openken-linux-x64.tar.gz"
-      sha256 "e85d07c2c20d6dc98da77a1e74341208c04ece9a59176a13fb885d78dd38307e"
+      url "https://github.com/variadic-sh/openken/releases/download/v0.2.0/openken-linux-x64.tar.gz"
+      sha256 "93df5e22c077ed71d0522800061d54c91bf01ffb3d66a7391fe1cc0d5364d86e"
     end
   end
 
