@@ -1,7 +1,7 @@
 # Variadic's Homebrew tap
 
-To install [`openken`](https://github.com/variadic-sh/openken), which searches, reads, and cites papers on [OpenKen](https://openken.org):
+To install [`moot`](https://github.com/variadic-sh/moot), which searches, reads, and cites papers on [Moot](https://moot.phd):
 
 ```sh
-brew install variadic-sh/tap/openken
+brew install variadic-sh/tap/moot
 ```

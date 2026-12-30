@@ -1,4 +1,4 @@
-# Takes the formula from the newest release of variadic-sh/openken, checks that the release was built
+# Takes the formula from the newest release of variadic-sh/moot, checks that the release was built
 # there, installs it on macOS and Linux, and commits it.
 name: update
 on:
@@ -25,20 +25,20 @@ jobs:
     steps:
       - name: Fetch the formula and check where it was built
         run: |
-          gh release download --repo variadic-sh/openken --pattern openken.rb
-          gh attestation verify openken.rb --repo variadic-sh/openken --signer-workflow variadic-sh/openken/.github/workflows/release.yml
+          gh release download --repo variadic-sh/moot --pattern moot.rb
+          gh attestation verify moot.rb --repo variadic-sh/moot --signer-workflow variadic-sh/moot/.github/workflows/release.yml
       - name: Install it
         run: |
           command -v brew > /dev/null || eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-          brew tap-new --no-git openken/check > /dev/null
-          cp openken.rb "$(brew --repository)/Library/Taps/openken/homebrew-check/Formula/openken.rb"
-          brew install openken/check/openken
-          brew test openken/check/openken
+          brew tap-new --no-git moot/check > /dev/null
+          cp moot.rb "$(brew --repository)/Library/Taps/moot/homebrew-check/Formula/moot.rb"
+          brew install moot/check/moot
+          brew test moot/check/moot
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: runner.os == 'Linux'
         with:
           name: formula
-          path: openken.rb
+          path: moot.rb
 
   commit:
     needs: check
@@ -55,8 +55,8 @@ jobs:
       - run: |
           git add Formula
           git diff --cached --quiet && exit 0
-          version="$(sed -n 's#.*/download/v\([^/]*\)/.*#\1#p' Formula/openken.rb | head -1)"
+          version="$(sed -n 's#.*/download/v\([^/]*\)/.*#\1#p' Formula/moot.rb | head -1)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "openken $version"
+          git commit -m "moot $version"
           git push
