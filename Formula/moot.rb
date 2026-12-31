@@ -5,23 +5,23 @@ class Moot < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/variadic-sh/moot/releases/download/v0.3.0/moot-darwin-arm64.tar.gz"
-      sha256 "92e5c099f22b1b74fa6b12893c28fd5ab01de8367a97c5edbb1afcc42b5b0478"
+      url "https://github.com/variadic-sh/moot/releases/download/v0.4.0/moot-darwin-arm64.tar.gz"
+      sha256 "aa7317f22e33fbc4e9bed77b49cc5bed3b6a3f1530a645e1e7bba42053f35ab4"
     end
     on_intel do
-      url "https://github.com/variadic-sh/moot/releases/download/v0.3.0/moot-darwin-x64.tar.gz"
-      sha256 "ce2ce1cc05e4c8253003e02b21e5119043d17787a273ed4204365b5ba0ad97e6"
+      url "https://github.com/variadic-sh/moot/releases/download/v0.4.0/moot-darwin-x64.tar.gz"
+      sha256 "ec139624f3e03e120a8ecf0b5942f794217aa3ea652482e290c12fe9d344a495"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/variadic-sh/moot/releases/download/v0.3.0/moot-linux-arm64.tar.gz"
-      sha256 "a3431b20c8c467e64181273214808e27b827819daf9b6e3fc163e5da5ade2abb"
+      url "https://github.com/variadic-sh/moot/releases/download/v0.4.0/moot-linux-arm64.tar.gz"
+      sha256 "e4b34074f4ebdd58e3620ae6d8ebd5effd2a35d01dc9db6d5293eb491f330192"
     end
     on_intel do
-      url "https://github.com/variadic-sh/moot/releases/download/v0.3.0/moot-linux-x64.tar.gz"
-      sha256 "9e9c60d4e830fd61f66afa1c99b40f71668bd654b8263c248204e3258dbb694a"
+      url "https://github.com/variadic-sh/moot/releases/download/v0.4.0/moot-linux-x64.tar.gz"
+      sha256 "04b313078a51edfb9c146671a0400511a0dc6229e5e5a777959e87965c40b0f9"
     end
   end
 
